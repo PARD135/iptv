@@ -1,0 +1,3 @@
+# Formato:  GrupoOriginal=NuevoNombre
+# Para eliminar un grupo: GrupoOriginal=-
+# Las carpetas aparecen en el mismo orden en que las escribas aquí.
