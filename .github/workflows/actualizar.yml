@@ -27,6 +27,9 @@ jobs:
             curl -fsSL "$url" | tr -d '\r' | grep -v '^#EXTM3U' >> lista.m3u || echo "Fallo: $url"
           done < fuentes.txt
 
+      - name: Ordenar y renombrar grupos
+        run: python3 procesar.py
+
       - name: Guardar cambios
         run: |
           git config user.name "github-actions"
