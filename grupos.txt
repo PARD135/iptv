@@ -1,15 +1,11 @@
-# ---- Carpetas por pais (el codigo viene en el tvg-id del canal) ----
 pais:hn=Honduras
-pais:mx=Mexico
+pais:mx=México
 
-# ---- Reglas por nombre de canal (si el nombre contiene el texto) ----
 canal:espn=Deportes - ESPN
 canal:fox sports=Deportes - Fox Sports
 canal:tigo sports=Deportes - Tigo Sports
 canal:bein=Deportes - Bein Sports
 
-Sports=Deportes
-# ---- Renombrar categorias (para canales que no cayeron en un pais) ----
 Pruebas=Pruebas
 News=Noticias
 Sports=Deportes
@@ -21,10 +17,5 @@ Movies=Películas
 Music=Música
 Documentary=Documentales
 Business=Negocios
-Culture=Pruebas
-General=General
 
-# ---- Eliminar ----
-Uncategorized=-
 *=-
-Sin grupo=-
