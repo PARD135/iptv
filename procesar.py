@@ -116,3 +116,17 @@ print("=== Carpetas finales ===")
 for g, n in Counter(x[0] for x in resultado).most_common():
     print(f"{g} = {n}")
 print(f"Total en lista final: {len(resultado)} canales")
+
+print("=== Revision final ===")
+sin_grupo = 0
+with open("lista.m3u", encoding="utf-8") as f:
+    for l in f:
+        if not l.startswith("#EXTINF"):
+            continue
+        if not re.search(r'group-title="[^"]+"', l):
+            sin_grupo += 1
+            if sin_grupo <= 5:
+                print("SIN GRUPO:", l.strip()[:250])
+        if "\\" in l:
+            print("CON BARRA:", l.strip()[:250])
+print("Canales sin group-title:", sin_grupo)
