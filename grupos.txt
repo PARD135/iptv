@@ -23,7 +23,6 @@ Undefined=-
 Auto=-
 Classic=-
 Comedy=-
-Culture=-
 Interactive=-
 Lifestyle=-
 Outdoor=-
