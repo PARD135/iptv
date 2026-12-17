@@ -1,5 +1,6 @@
 # ---- Carpetas por pais (el codigo viene en el tvg-id del canal) ----
 pais:hn=Honduras
+pais:mx=Mexico
 
 # ---- Reglas por nombre de canal (si el nombre contiene el texto) ----
 canal:espn=Deportes - ESPN
