@@ -25,4 +25,5 @@ Culture=Pruebas
 General=General
 
 # ---- Eliminar ----
+Uncategorized=-
 *=-
