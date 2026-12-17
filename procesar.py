@@ -105,10 +105,21 @@ for b in bloques:
     if not grupo or grupo == "-":
         continue  # eliminado
 
-    if m:
-        b[idx] = re.sub(r'group-title="[^"]*"', lambda _: 'group-title="%s"' % grupo, extinf, count=1)
-    else:
-        b[idx] = re.sub(r'^(#EXTINF:-?\d+(?:\.\d+)?)', lambda x: x.group(1) + ' group-title="%s"' % grupo, extinf, count=1)
+ #   if m:
+ #       b[idx] = re.sub(r'group-title="[^"]*"', lambda _: 'group-title="%s"' % grupo, extinf, count=1)
+  #  else:
+  #      b[idx] = re.sub(r'^(#EXTINF:-?\d+(?:\.\d+)?)', lambda x: x.group(1) + ' group-title="%s"' % grupo, extinf, count=1)
+  #  resultado.append((grupo, b))
+
+    nombre_real = extinf.rsplit(",", 1)[-1].strip()
+    logo = re.search(r'tvg-logo="([^"]*)"', extinf)
+    tid = re.search(r'tvg-id="([^"]*)"', extinf)
+    attrs = ""
+    if tid:
+        attrs += ' tvg-id="%s"' % tid.group(1)
+    if logo:
+        attrs += ' tvg-logo="%s"' % logo.group(1)
+    b = ['#EXTINF:-1%s group-title="%s",%s' % (attrs, grupo, nombre_real), b[-1].strip()]
     resultado.append((grupo, b))
 
 resultado.sort(key=lambda x: (orden.index(x[0]) if x[0] in orden else len(orden), x[0].lower()))
