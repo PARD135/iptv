@@ -33,6 +33,17 @@ cat, pais, canal, orden, defecto = leer_reglas("grupos.txt")
 with open("lista.m3u", encoding="utf-8", errors="ignore") as f:
     lineas = [l.rstrip("\r\n") for l in f]
 
+def limpiar_comas(linea):
+    salida, dentro = [], False
+    for ch in linea:
+        if ch == '"':
+            dentro = not dentro
+        if ch == "," and dentro:
+            continue
+        salida.append(ch)
+    return "".join(salida)
+    
+
 bloques, actual = [], []
 for l in lineas:
     if l.startswith("#EXTM3U") or not l.strip():
@@ -54,7 +65,8 @@ for b in bloques:
         continue  # canal repetido
     vistos.add(url)
 
-    extinf = b[idx]
+    extinf = limpiar_comas(b[idx])
+    
     m = re.search(r'group-title="([^"]*)"', extinf)
     partes = [p.strip() for p in (m.group(1) if m else "").split(";") if p.strip()] or ["Sin grupo"]
     originales[partes[0]] += 1
