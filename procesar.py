@@ -10,6 +10,9 @@ def leer_reglas(ruta):
                 if not linea or linea.startswith("#") or "=" not in linea:
                     continue
                 origen, nuevo = [x.strip() for x in linea.split("=", 1)]
+                nuevo = nuevo.replace("–", "-").replace("—", "-")
+                if not nuevo:
+                    nuevo = "-"
                 o = origen.lower()
                 if o.startswith("pais:"):
                     pais[o[5:].strip()] = nuevo
