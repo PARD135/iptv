@@ -15,6 +15,16 @@ Kids=Infantil
 Movies=Películas
 Music=Música
 Documentary=Documentales
+Business=Negocios
+Culture=Pruebas
 
 # ---- Eliminar ----
 Undefined=-
+Auto=-
+Classic=-
+Comedy=-
+Culture=-
+Interactive=-
+Lifestyle=-
+Outdoor=-
+Public=-
