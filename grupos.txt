@@ -5,6 +5,8 @@ canal:espn=Deportes - ESPN
 canal:fox sports=Deportes - Fox Sports
 canal:tigo sports=Deportes - Tigo Sports
 canal:bein=Deportes - Bein Sports
+canal:telemundo=Telemundo
+canal:rcn=RCN
 
 Pruebas=Pruebas
 News=Noticias
