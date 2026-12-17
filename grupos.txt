@@ -17,13 +17,7 @@ Music=Música
 Documentary=Documentales
 Business=Negocios
 Culture=Pruebas
+General=General
 
 # ---- Eliminar ----
-Undefined=-
-Auto=-
-Classic=-
-Comedy=-
-Interactive=-
-Lifestyle=-
-Outdoor=-
-Public=-
+*=-
