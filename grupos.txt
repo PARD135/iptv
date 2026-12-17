@@ -27,3 +27,4 @@ General=General
 # ---- Eliminar ----
 Uncategorized=-
 *=-
+Sin grupo=-
