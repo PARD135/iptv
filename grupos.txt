@@ -2,7 +2,7 @@
 pais:hn=Honduras
 
 # ---- Reglas por nombre de canal (si el nombre contiene el texto) ----
-# canal:espn=Deportes
+# canal:espn=Deportes-ESPN
 
 # ---- Renombrar categorias (para canales que no cayeron en un pais) ----
 Pruebas=Pruebas
