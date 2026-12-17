@@ -1,3 +1,20 @@
-# Formato:  GrupoOriginal=NuevoNombre
-# Para eliminar un grupo: GrupoOriginal=-
-# Las carpetas aparecen en el mismo orden en que las escribas aquí.
+# ---- Carpetas por pais (el codigo viene en el tvg-id del canal) ----
+pais:hn=Honduras
+
+# ---- Reglas por nombre de canal (si el nombre contiene el texto) ----
+# canal:espn=Deportes
+
+# ---- Renombrar categorias (para canales que no cayeron en un pais) ----
+Pruebas=Pruebas
+News=Noticias
+Sports=Deportes
+Entertainment=Entretenimiento
+Religious=Religiosos
+Education=Educativos
+Kids=Infantil
+Movies=Películas
+Music=Música
+Documentary=Documentales
+
+# ---- Eliminar ----
+Undefined=-
