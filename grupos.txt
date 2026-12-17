@@ -2,8 +2,12 @@
 pais:hn=Honduras
 
 # ---- Reglas por nombre de canal (si el nombre contiene el texto) ----
-# canal:espn=Deportes-ESPN
+canal:espn=Deportes - ESPN
+canal:fox sports=Deportes - Fox Sports
+canal:tigo sports=Deportes - Tigo Sports
+canal:bein=Deportes - Bein Sports
 
+Sports=Deportes
 # ---- Renombrar categorias (para canales que no cayeron en un pais) ----
 Pruebas=Pruebas
 News=Noticias
